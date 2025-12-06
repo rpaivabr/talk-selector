@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import './App.css';
 import { scheduleData } from './data';
-import logoHeed from './assets/logo.png'; // Certifique-se que a imagem está aqui
+import logoHeed from './assets/logo.png'; 
 
 function App() {
   const [selections, setSelections] = useState({});
@@ -52,7 +52,14 @@ function App() {
           <img src={logoHeed} alt="Heed Solutions" className="heed-logo" />
           <h1>Minha Agenda</h1>
           <h2>
-            <a href="https://www.devpira.com.br/eventos/Festival2025" target="_blank" rel="noopener noreferrer">DevPira Festival 2025</a></h2>
+            <a 
+              href="https://www.devpira.com.br/eventos/Festival2025" 
+              target="_blank" 
+              rel="noopener noreferrer"
+            >
+              DevPira Festival 2025
+            </a>
+          </h2>
         </header>
 
         <div className="slots-container">

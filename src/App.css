@@ -1,12 +1,11 @@
 :root {
-  --bg-color: #0a0a0a;         /* Fundo quase preto */
-  --card-bg: #161616;          /* Cinza muito escuro para cards */
-  --card-border: #2a2a2a;      /* Borda sutil */
+  --bg-color: #0a0a0a;
+  --card-bg: #161616;
+  --card-border: #2a2a2a;
   --text-primary: #ffffff;
   --text-secondary: #a1a1aa;
-  --accent-cyan: #00e5ff;      /* Ciano da logo da Heed */
-  --accent-blue: #0056b3;      /* Azul da logo da Heed */
-  --highlight-bg: #1a1e2e;     /* Fundo azulado muito escuro */
+  --accent-cyan: #00e5ff;
+  --highlight-bg: #1a1e2e;
 }
 
 * {
@@ -19,13 +18,20 @@
 body {
   background-color: var(--bg-color);
   color: var(--text-primary);
+  display: block;
 }
 
+/* LINKS (Seu código inserido aqui) */
 a, a:hover, a:visited {
   font-weight: 500;
   color: var(--accent-cyan);
   text-decoration: underline;
   font-size: 1.1rem;
+  transition: opacity 0.2s;
+}
+
+a:hover {
+  opacity: 0.8;
 }
 
 .app-wrapper {
@@ -34,11 +40,12 @@ a, a:hover, a:visited {
   flex-direction: column;
 }
 
+/* LAYOUT CENTRALIZADO E RESPONSIVO */
 .app-container {
-  max-width: 600px;
-  margin: 0 auto;
-  padding: 20px;
   width: 100%;
+  max-width: 1240px; /* Limite para desktop */
+  margin: 0 auto;    /* Centralizar horizontalmente */
+  padding: 20px;     /* Padding para mobile e desktop */
   flex: 1;
   display: flex;
   flex-direction: column;
@@ -52,7 +59,7 @@ a, a:hover, a:visited {
 }
 
 .heed-logo {
-  height: 50px; /* Ajuste conforme necessário */
+  height: 50px;
   margin-bottom: 15px;
   display: block;
   margin-left: auto;
@@ -80,14 +87,14 @@ a, a:hover, a:visited {
   display: flex;
   flex-direction: column;
   gap: 16px;
-  flex: 1; /* Empurra o footer para baixo */
+  flex: 1;
 }
 
 .slot-card {
   background: var(--card-bg);
   border: 1px solid var(--card-border);
   border-radius: 16px;
-  padding: 20px;
+  padding: 24px; /* Aumentei um pouco o padding interno */
   cursor: pointer;
   transition: all 0.2s ease;
   position: relative;
@@ -95,11 +102,10 @@ a, a:hover, a:visited {
 }
 
 .slot-card:active {
-  transform: scale(0.98);
+  transform: scale(0.99);
   background: #222;
 }
 
-/* Efeito de brilho lateral quando selecionado */
 .slot-card.has-selection {
   border-color: var(--accent-cyan);
   background: linear-gradient(145deg, var(--card-bg) 60%, rgba(0, 229, 255, 0.05));
@@ -154,14 +160,14 @@ a, a:hover, a:visited {
 }
 
 .slot-title {
-  font-size: 1.1rem;
+  font-size: 1.2rem;
   margin-bottom: 6px;
   line-height: 1.4;
   color: #fff;
 }
 
 .slot-speaker {
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   color: var(--text-secondary);
 }
 
@@ -199,10 +205,10 @@ a, a:hover, a:visited {
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(0, 0, 0, 0.85); /* Fundo mais escuro */
+  background: rgba(0, 0, 0, 0.85);
   backdrop-filter: blur(4px);
   display: flex;
-  align-items: flex-end;
+  align-items: flex-end; /* Mobile: fundo */
   z-index: 1000;
   animation: fadeIn 0.2s ease-out;
 }
@@ -225,7 +231,7 @@ a, a:hover, a:visited {
     justify-content: center;
   }
   .modal-content {
-    width: 500px;
+    width: 600px; /* Largura do modal no Desktop */
     border-radius: 20px;
     max-height: 80vh;
     border: 1px solid var(--card-border);
@@ -237,12 +243,12 @@ a, a:hover, a:visited {
   justify-content: space-between;
   align-items: center;
   margin-bottom: 20px;
-  position: sticky;
-  top: 0;
-  background: #1a1a1a;
+  
+  /* REMOVIDO STICKY PARA ROLAR JUNTO */
+  position: relative; 
+  
   padding-bottom: 15px;
   border-bottom: 1px solid var(--card-border);
-  z-index: 10;
 }
 
 .modal-header h3 {
