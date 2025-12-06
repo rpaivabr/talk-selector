@@ -51,7 +51,8 @@ function App() {
         <header className="header">
           <img src={logoHeed} alt="Heed Solutions" className="heed-logo" />
           <h1>Minha Agenda</h1>
-          <h2>DevPira Festival 2025</h2>
+          <h2>
+            <a href="https://www.devpira.com.br/eventos/Festival2025" target="_blank" rel="noopener noreferrer">DevPira Festival 2025</a></h2>
         </header>
 
         <div className="slots-container">

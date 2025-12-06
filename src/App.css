@@ -21,6 +21,13 @@ body {
   color: var(--text-primary);
 }
 
+a, a:hover, a:visited {
+  font-weight: 500;
+  color: var(--accent-cyan);
+  text-decoration: underline;
+  font-size: 1.1rem;
+}
+
 .app-wrapper {
   min-height: 100vh;
   display: flex;
