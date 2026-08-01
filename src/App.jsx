@@ -53,11 +53,11 @@ function App() {
           <h1>Minha Agenda</h1>
           <h2>
             <a 
-              href="https://www.devpira.com.br/eventos/Festival2025" 
+                href="https://gdgcampinas.github.io/EloTech-Agibank/" 
               target="_blank" 
               rel="noopener noreferrer"
             >
-              DevPira Festival 2025
+                EloTech Campinas 2026
             </a>
           </h2>
         </header>
